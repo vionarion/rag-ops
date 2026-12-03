@@ -1,0 +1,50 @@
+{"id": 1, "question": "What is a Kubernetes Deployment and how does it manage ReplicaSets?", "expected_doc": "concepts/workloads/controllers/deployment.md", "source": "kubernetes"}
+{"id": 2, "question": "How does a StatefulSet give Pods stable network identities?", "expected_doc": "concepts/workloads/controllers/statefulset.md", "source": "kubernetes"}
+{"id": 3, "question": "What does a DaemonSet guarantee about Pods running on every node?", "expected_doc": "concepts/workloads/controllers/daemonset.md", "source": "kubernetes"}
+{"id": 4, "question": "How do CronJobs schedule recurring Jobs in Kubernetes?", "expected_doc": "concepts/workloads/controllers/cron-jobs.md", "source": "kubernetes"}
+{"id": 5, "question": "What happens to a Job's Pods when the Job completes?", "expected_doc": "concepts/workloads/controllers/job.md", "source": "kubernetes"}
+{"id": 6, "question": "What are init containers and when do they run relative to app containers?", "expected_doc": "concepts/workloads/pods/init-containers.md", "source": "kubernetes"}
+{"id": 7, "question": "What are sidecar containers used for in a Pod?", "expected_doc": "concepts/workloads/pods/sidecar-containers.md", "source": "kubernetes"}
+{"id": 8, "question": "What are the phases of the Pod lifecycle in Kubernetes?", "expected_doc": "concepts/workloads/pods/pod-lifecycle.md", "source": "kubernetes"}
+{"id": 9, "question": "What is Pod Quality of Service (QoS) and how is it determined?", "expected_doc": "concepts/workloads/pods/pod-qos.md", "source": "kubernetes"}
+{"id": 10, "question": "What are liveness, readiness and startup probes used for?", "expected_doc": "concepts/workloads/pods/probes.md", "source": "kubernetes"}
+{"id": 11, "question": "What is a static Pod and how is it different from a regular Pod?", "expected_doc": "concepts/workloads/pods/static-pods.md", "source": "kubernetes"}
+{"id": 12, "question": "How does the Horizontal Pod Autoscaler decide to scale a Deployment?", "expected_doc": "concepts/workloads/autoscaling/horizontal-pod-autoscale.md", "source": "kubernetes"}
+{"id": 13, "question": "What does the Vertical Pod Autoscaler adjust for running Pods?", "expected_doc": "concepts/workloads/autoscaling/vertical-pod-autoscale.md", "source": "kubernetes"}
+{"id": 14, "question": "What is a Kubernetes Service and how does it expose a set of Pods?", "expected_doc": "concepts/services-networking/service.md", "source": "kubernetes"}
+{"id": 15, "question": "What problem does Ingress solve compared to a plain Service?", "expected_doc": "concepts/services-networking/ingress.md", "source": "kubernetes"}
+{"id": 16, "question": "What does an Ingress controller do in a cluster?", "expected_doc": "concepts/services-networking/ingress-controllers.md", "source": "kubernetes"}
+{"id": 17, "question": "How does cluster DNS resolve names for Pods and Services?", "expected_doc": "concepts/services-networking/dns-pod-service.md", "source": "kubernetes"}
+{"id": 18, "question": "How do NetworkPolicies restrict traffic between Pods?", "expected_doc": "concepts/services-networking/network-policies.md", "source": "kubernetes"}
+{"id": 19, "question": "What are EndpointSlices and why do they scale better than Endpoints?", "expected_doc": "concepts/services-networking/endpoint-slices.md", "source": "kubernetes"}
+{"id": 20, "question": "What is dual-stack networking in Kubernetes?", "expected_doc": "concepts/services-networking/dual-stack.md", "source": "kubernetes"}
+{"id": 21, "question": "What is a ConfigMap used for and how is it consumed by a Pod?", "expected_doc": "concepts/configuration/configmap.md", "source": "kubernetes"}
+{"id": 22, "question": "What is a Kubernetes Secret and how does it differ from a ConfigMap?", "expected_doc": "concepts/configuration/secret.md", "source": "kubernetes"}
+{"id": 23, "question": "How do you set CPU and memory requests and limits for a container?", "expected_doc": "concepts/configuration/manage-resources-containers.md", "source": "kubernetes"}
+{"id": 24, "question": "What is a kubeconfig file and how does it organize cluster access?", "expected_doc": "concepts/configuration/organize-cluster-access-kubeconfig.md", "source": "kubernetes"}
+{"id": 25, "question": "What are PersistentVolumes and PersistentVolumeClaims?", "expected_doc": "concepts/storage/persistent-volumes.md", "source": "kubernetes"}
+{"id": 26, "question": "What is dynamic provisioning of storage in Kubernetes?", "expected_doc": "concepts/storage/dynamic-provisioning.md", "source": "kubernetes"}
+{"id": 27, "question": "What is a StorageClass used for?", "expected_doc": "concepts/storage/storage-classes.md", "source": "kubernetes"}
+{"id": 28, "question": "What is ephemeral storage and how does it differ from persistent storage?", "expected_doc": "concepts/storage/ephemeral-storage.md", "source": "kubernetes"}
+{"id": 29, "question": "What are volume snapshots used for?", "expected_doc": "concepts/storage/volume-snapshots.md", "source": "kubernetes"}
+{"id": 30, "question": "How do you assign CPU resources to a container as a task?", "expected_doc": "tasks/configure-pod-container/assign-cpu-resource.md", "source": "kubernetes"}
+{"id": 31, "question": "How do you configure a Pod's security context?", "expected_doc": "tasks/configure-pod-container/security-context.md", "source": "kubernetes"}
+{"id": 32, "question": "How do you pull an image from a private registry in Kubernetes?", "expected_doc": "tasks/configure-pod-container/pull-image-private-registry.md", "source": "kubernetes"}
+{"id": 33, "question": "How do you assign a Pod to specific nodes using node affinity?", "expected_doc": "tasks/configure-pod-container/assign-pods-nodes-using-node-affinity.md", "source": "kubernetes"}
+{"id": 34, "question": "What is the Terraform state file and what does it track?", "expected_doc": "language/state/purpose.mdx", "source": "terraform"}
+{"id": 35, "question": "How does Terraform lock state to prevent concurrent writes?", "expected_doc": "language/state/locking.mdx", "source": "terraform"}
+{"id": 36, "question": "What is a Terraform remote backend and why use one?", "expected_doc": "language/state/remote.mdx", "source": "terraform"}
+{"id": 37, "question": "What are Terraform workspaces used for?", "expected_doc": "language/state/workspaces.mdx", "source": "terraform"}
+{"id": 38, "question": "How do you configure the S3 backend for Terraform state?", "expected_doc": "language/backend/s3.mdx", "source": "terraform"}
+{"id": 39, "question": "How do you configure a local backend in Terraform?", "expected_doc": "language/backend/local.mdx", "source": "terraform"}
+{"id": 40, "question": "What does the Terraform resource block configure?", "expected_doc": "language/block/resource.mdx", "source": "terraform"}
+{"id": 41, "question": "What does the Terraform variable block define?", "expected_doc": "language/block/variable.mdx", "source": "terraform"}
+{"id": 42, "question": "What is the purpose of the Terraform output block?", "expected_doc": "language/block/output.mdx", "source": "terraform"}
+{"id": 43, "question": "What does the Terraform locals block do?", "expected_doc": "language/block/locals.mdx", "source": "terraform"}
+{"id": 44, "question": "What does the count meta-argument do for a Terraform resource?", "expected_doc": "language/meta-arguments/count.mdx", "source": "terraform"}
+{"id": 45, "question": "What does for_each let you do with Terraform resources?", "expected_doc": "language/meta-arguments/for_each.mdx", "source": "terraform"}
+{"id": 46, "question": "What does depends_on do when Terraform cannot infer a dependency?", "expected_doc": "language/meta-arguments/depends_on.mdx", "source": "terraform"}
+{"id": 47, "question": "How do you develop a reusable Terraform module?", "expected_doc": "language/modules/develop/index.mdx", "source": "terraform"}
+{"id": 48, "question": "Where can Terraform modules be sourced from?", "expected_doc": "language/modules/sources.mdx", "source": "terraform"}
+{"id": 49, "question": "How do you mark a Terraform output or variable as sensitive?", "expected_doc": "language/manage-sensitive-data/index.mdx", "source": "terraform"}
+{"id": 50, "question": "What is the Terraform dependency lock file for?", "expected_doc": "language/files/dependency-lock.mdx", "source": "terraform"}

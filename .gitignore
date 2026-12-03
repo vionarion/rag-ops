@@ -1,0 +1,9 @@
+corpus/
+.venv/
+__pycache__/
+*.pyc
+.env
+data/
+*.onnx
+.pytest_cache/
+.ragops_cache/
